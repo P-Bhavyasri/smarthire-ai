@@ -102,7 +102,7 @@ streamlit run app.py
 
 **Bhavyasri Padyala**
 
-* Aspiring AI/ML Engineer
+* Aspiring AI Engineer
 * Interested in real-world AI applications
 ---
 ## conclusion
